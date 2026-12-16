@@ -1,10 +1,10 @@
-# CineArşiv — Kişisel Film & Yeni Vizyon Rehberi
+# Güneş Arşivi — Kişisel Film & Yeni Vizyon Rehberi
 
 **Ders:** BPR201 - İnternet Tabanlı Programlama (Final Projesi)  
 **Teslim Biçimi:** Yerel Proje Arşivi (`OGRNO_AD_SOYAD.zip`) ve Proje Raporu (`OGRNO_AD_SOYAD.pdf`)
 
 ## Proje Amacı ve Hedef Kitle
-**CineArşiv**, bilim kurgudan animasyona, festival ödüllü yapımlardan 2024–2026 döneminin en yeni vizyon filmlerine kadar farklı türlerdeki filmleri bir araya getiren SQLite veritabanı destekli kişisel bir film kataloğudur.  
+**Güneş Arşivi**, bilim kurgudan animasyona, festival ödüllü yapımlardan 2024–2026 döneminin en yeni vizyon filmlerine kadar farklı türlerdeki filmleri bir araya getiren SQLite veritabanı destekli kişisel bir film kataloğudur.
 **Hedef Kitle:** Ne izleyeceğine hızlıca karar vermek isteyen sinemaseverler ve güncel, çeşitli film önerileri arayan izleyicilerdir.
 
 ## Veritabanı Durumu ve Şema

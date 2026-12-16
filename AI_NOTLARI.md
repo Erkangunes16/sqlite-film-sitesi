@@ -1,6 +1,6 @@
 # Yapay Zekâ Kullanım Kaydı (AI_NOTLARI.md)
 
-Bu belge, **CineArşiv** projesinin geliştirme sürecinde kullanılan yapay zekâ araçlarını, tam prompt metinlerini, karar gerekçelerini ve kendi sözlerimle yazılmış kod açıklamalarını içerir.
+Bu belge, **Güneş Arşivi** projesinin geliştirme sürecinde kullanılan yapay zekâ araçlarını, tam prompt metinlerini, karar gerekçelerini ve kendi sözlerimle yazılmış kod açıklamalarını içerir.
 
 ---
 

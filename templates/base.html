@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}CineArşiv | Kişisel Film Rehberi{% endblock %}</title>
+    <title>{% block title %}Güneş Arşivi | Kişisel Film Rehberi{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
@@ -11,7 +11,7 @@
         <div class="container header-inner">
             <a href="{{ url_for('index') }}" class="brand">
                 <span class="brand-icon" aria-hidden="true">&#127916;</span>
-                <span class="brand-text">Cine<strong>Arşiv</strong></span>
+                <span class="brand-text">Güneş <strong>Arşivi</strong></span>
             </a>
             <nav aria-label="Ana Menü" class="main-nav">
                 <a href="{{ url_for('index') }}" class="nav-link {% if aktif_sayfa == 'anasayfa' %}active{% endif %}">Ana Sayfa</a>
@@ -28,7 +28,7 @@
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <p>CineArşiv &copy; 2026 &mdash; BPR201 İnternet Tabanlı Programlama Final Projesi</p>
+            <p>Güneş Arşivi &copy; 2026 &mdash; BPR201 İnternet Tabanlı Programlama Final Projesi</p>
             <p class="footer-sub">SQLite + Flask + Vanilla JS ile geliştirilmiş kişisel film kataloğu.</p>
         </div>
     </footer>

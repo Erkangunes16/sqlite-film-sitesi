@@ -1,6 +1,6 @@
 # Test Senaryoları ve Sonuçları (TEST_NOTLARI.md)
 
-Bu dosya, **CineArşiv** web uygulamasının T1–T9 arası işlevsel, arayüz ve veri kalıcılığı testlerinin sonuçlarını içerir.
+Bu dosya, **Güneş Arşivi** web uygulamasının T1–T9 arası işlevsel, arayüz ve veri kalıcılığı testlerinin sonuçlarını içerir.
 
 | No | Test Girdisi | Beklenen Sonuç | Gerçekleşen Sonuç | Karar | Ekran Görüntüsü |
 | :--- | :--- | :--- | :--- | :--- | :--- |
