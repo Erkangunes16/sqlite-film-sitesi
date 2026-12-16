@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Ana Sayfa | CineArşiv{% endblock %}
+
+{% block content %}
+<section class="hero-card">
+    <div class="hero-badge">Kişisel Sinema &amp; Vizyon Kataloğu</div>
+    <h1>CineArşiv: Seçkin Filmler ve Yeni Vizyon Rehberi</h1>
+    <p class="hero-desc">
+        Bilim kurgudan animasyona, festival ödüllü bağımsız yapımlardan 2024–2026 döneminin en yeni vizyon filmlerine kadar özenle derlenmiş kişisel sinema arşivi.
+    </p>
+    <div class="audience-box">
+        <strong>Hedef Kitle:</strong> Ne izleyeceğine hızlıca karar vermek isteyen sinemaseverler, farklı türlerde güncel ve ödüllü film önerileri arayan izleyiciler.
+    </div>
+
+    <div class="hero-actions">
+        <div class="stat-pill">
+            <span class="stat-number">{{ toplam_film }}</span>
+            <span class="stat-label">Veritabanındaki Film Sayısı</span>
+        </div>
+        <a href="{{ url_for('icerikler') }}" class="btn btn-primary">Tüm Filmleri İncele &rarr;</a>
+        <a href="{{ url_for('ekle') }}" class="btn btn-secondary">+ Yeni Film Ekle</a>
+    </div>
+</section>
+
+<section class="recent-section">
+    <div class="section-head">
+        <h2>Arşive Son Eklenen Filmler</h2>
+        <a href="{{ url_for('icerikler') }}" class="text-link">Arama yap &amp; tümünü gör &rarr;</a>
+    </div>
+    <div class="film-grid">
+        {% for film in son_filmler %}
+        <article class="film-card">
+            <div class="film-meta">{{ film['bilgi'] }}</div>
+            <h3 class="film-title">{{ film['baslik'] }}</h3>
+            <p class="film-desc">{{ film['aciklama'] }}</p>
+        </article>
+        {% endfor %}
+    </div>
+</section>
+{% endblock %}

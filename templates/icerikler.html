@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}İçerikler (Film Kataloğu) | CineArşiv{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Film Kataloğu ve Arşiv</h1>
+    <p>Veritabanında kayıtlı tüm filmleri başlığa göre anlık filtreleyebilir, tür ve vizyon yılı bilgilerini inceleyebilirsiniz.</p>
+</section>
+
+<section class="search-panel" aria-label="Film Arama Alanı">
+    <div class="search-row">
+        <div class="search-input-group">
+            <label for="arama-kutusu" class="search-label">Film Başlığına Göre Ara</label>
+            <input
+                type="text"
+                id="arama-kutusu"
+                class="form-input"
+                placeholder="Örn: Dune, Anora, Oppenheimer, Superman..."
+                autocomplete="off"
+            >
+        </div>
+        <button type="button" id="temizle-btn" class="btn btn-secondary">Temizle</button>
+    </div>
+
+    <div class="search-status-bar">
+        <p id="sonuc-sayaci" class="result-counter" aria-live="polite">Filmler yükleniyor...</p>
+        <div class="quick-tags" aria-label="Örnek hızlı aramalar">
+            <span>Hızlı İpuçları:</span>
+            <button type="button" class="tag-btn" data-query="Dune">Dune</button>
+            <button type="button" class="tag-btn" data-query="2025">2025 (Başlıkta varsa)</button>
+            <button type="button" class="tag-btn" data-query="Ters Yüz">Ters Yüz</button>
+            <button type="button" class="tag-btn" data-query="Odyssey">Odyssey</button>
+        </div>
+    </div>
+</section>
+
+<div id="bos-sonuc-mesaji" class="empty-state hidden" role="status">
+    <div class="empty-icon" aria-hidden="true">&#128269;</div>
+    <h2>Eşleşen Film Bulunamadı</h2>
+    <p>Aradığınız başlığa uygun bir film veritabanında yer almıyor. Farklı bir kelime deneyebilir veya yeni film ekleyebilirsiniz.</p>
+    <a href="{{ url_for('ekle') }}" class="btn btn-primary">Yeni Film Ekle</a>
+</div>
+
+<section id="film-listesi" class="film-grid" aria-label="Film Listesi">
+    <!-- Kartlar script.js tarafından /api/icerikler uç noktasından çekilerek oluşturulur -->
+</section>
+{% endblock %}

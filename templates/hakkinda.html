@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Hakkında | CineArşiv{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <h1>Proje Hakkında</h1>
+    <p>CineArşiv'in ortaya çıkış amacı, hedef kitlesi ve teknik altyapısı.</p>
+</section>
+
+<div class="about-grid">
+    <article class="about-card">
+        <h2>Konuyu Seçme Gerekçesi</h2>
+        <p>
+            Sinema, farklı türleri ve dönemleriyle hem kültürel hem de sanatsal açıdan zengin bir ilgi alanıdır. 
+            Ancak dijital platformlardaki içerik yoğunluğu içinde kaliteli, ödüllü veya yeni vizyona giren yapımları takip etmek zorlaşmaktadır. 
+            Bu projede hem 2024–2026 döneminin öne çıkan yeni filmlerini hem de sinema tarihine iz bırakan çeşitliliği tek bir kişisel katalogda toplamak amaçlanmıştır.
+        </p>
+    </article>
+
+    <article class="about-card">
+        <h2>Ziyaretçiye Nasıl Yardımcı Olur?</h2>
+        <p>
+            Ziyaretçiler, sayfa yenilemeye gerek kalmadan film başlıkları üzerinde anlık arama yapabilir; filmlerin türü, vizyon yılı, yönetmeni ve kısa özeti hakkında tek bakışta bilgi edinebilir. 
+            Ayrıca <strong>Ekle</strong> sayfası üzerinden kendi beğendikleri filmleri doğrudan SQLite veritabanına ekleyerek arşivi büyütebilirler.
+        </p>
+    </article>
+
+    <article class="about-card">
+        <h2>Teknik Mimari ve Veri Kalıcılığı</h2>
+        <p>
+            Uygulama Python Flask arka ucu ve SQLite veritabanı üzerinde çalışmaktadır. Şu anda veritabanında aktif olarak <strong>{{ toplam_film }}</strong> film kaydı bulunmaktadır. 
+            Tüm içerikler REST API (<code>GET /api/icerikler</code> ve <code>POST /api/icerikler</code>) üzerinden dinamik olarak yönetilir.
+        </p>
+    </article>
+</div>
+{% endblock %}

@@ -1,0 +1,6 @@
+Bu klasöre aşağıdaki 5 ekran görüntüsünü ekleyiniz (hem bu klasörde hem de PDF raporunda yer almalıdır):
+1. 01_anasayfa.png -> Ana Sayfa görünümü (Zorunlu ilk ekran görüntüsü)
+2. 02_arama_sonucu.png -> İçerikler sayfasında normal arama örneği (örn. 'Dune' araması)
+3. 03_bos_sonuc.png -> İçerikler sayfasında eşleşme olmadığında çıkan boş sonuç mesajı
+4. 04_ekle_ve_yeni_kart.png -> Ekle formu ve veritabanına kaydedilen yeni film kartı
+5. 05_mobil_390px.png -> Tarayıcı geliştirici araçlarında 390 px genişlikte mobil görünüm
