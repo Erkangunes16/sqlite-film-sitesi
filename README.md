@@ -8,7 +8,7 @@
 **Hedef Kitle:** Ne izleyeceğine hızlıca karar vermek isteyen sinemaseverler ve güncel, çeşitli film önerileri arayan izleyicilerdir.
 
 ## Veritabanı Durumu ve Şema
-Veritabanı dosyası (`data/site.db`) projede hazır olarak bulunmaktadır; ayrıca istenirse `seed.py` betiği çalıştırılarak sıfırdan oluşturulabilir ve başlangıçta 18 farklı türde/yeni vizyon film kaydıyla doldurulur.
+Uygulama ilk açıldığında veritabanı otomatik olarak 100 farklı filmle doldurulur. Daha sonra `python seed.py` çalıştırmak eksik başlangıç filmlerini ekler ve mevcut film kayıtlarını korur.
 
 ### Tablo Şeması (`schema.sql`)
 ```sql

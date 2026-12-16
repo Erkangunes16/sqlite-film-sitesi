@@ -4,30 +4,33 @@
 {% block content %}
 <section class="page-header">
     <h1>Film Kataloğu ve Arşiv</h1>
-    <p>Veritabanında kayıtlı tüm filmleri başlığa göre anlık filtreleyebilir, tür ve vizyon yılı bilgilerini inceleyebilirsiniz.</p>
+    <p>100 farklı filmi ad, tür, yıl veya konuya göre arayabilirsiniz.</p>
 </section>
 
 <section class="search-panel" aria-label="Film Arama Alanı">
-    <div class="search-row">
-        <div class="search-input-group">
-            <label for="arama-kutusu" class="search-label">Film Başlığına Göre Ara</label>
-            <input
-                type="text"
-                id="arama-kutusu"
-                class="form-input"
-                placeholder="Örn: Dune, Anora, Oppenheimer, Superman..."
-                autocomplete="off"
-            >
+    <form id="film-arama-form" role="search">
+        <div class="search-row">
+            <div class="search-input-group">
+                <label for="arama-kutusu" class="search-label">Film adı, tür, yıl veya konu</label>
+                <input
+                    type="search"
+                    id="arama-kutusu"
+                    class="form-input"
+                    placeholder="Örn: Dune, komedi, 2024..."
+                    autocomplete="off"
+                >
+            </div>
+            <button type="submit" class="btn btn-primary">Ara</button>
+            <button type="button" id="temizle-btn" class="btn btn-secondary">Temizle</button>
         </div>
-        <button type="button" id="temizle-btn" class="btn btn-secondary">Temizle</button>
-    </div>
+    </form>
 
     <div class="search-status-bar">
         <p id="sonuc-sayaci" class="result-counter" aria-live="polite">Filmler yükleniyor...</p>
         <div class="quick-tags" aria-label="Örnek hızlı aramalar">
             <span>Hızlı İpuçları:</span>
             <button type="button" class="tag-btn" data-query="Dune">Dune</button>
-            <button type="button" class="tag-btn" data-query="2025">2025 (Başlıkta varsa)</button>
+            <button type="button" class="tag-btn" data-query="2025">2025</button>
             <button type="button" class="tag-btn" data-query="Ters Yüz">Ters Yüz</button>
             <button type="button" class="tag-btn" data-query="Odyssey">Odyssey</button>
         </div>

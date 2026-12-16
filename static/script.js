@@ -1,6 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
     const filmListesiEl = document.getElementById("film-listesi");
     const aramaKutusuEl = document.getElementById("arama-kutusu");
+    const filmAramaFormEl = document.getElementById("film-arama-form");
     const temizleBtnEl = document.getElementById("temizle-btn");
     const sonucSayaciEl = document.getElementById("sonuc-sayaci");
     const bosSonucEl = document.getElementById("bos-sonuc-mesaji");
@@ -40,7 +41,7 @@ document.addEventListener("DOMContentLoaded", () => {
         `).join("");
     }
 
-    // Tarayıcı tarafında yalnızca başlığa göre büyük/küçük harf duyarsız arama
+    // Başlık, tür/yıl bilgisi ve özet alanlarında büyük/küçük harf duyarsız arama
     function filmleriFiltrele() {
         if (!aramaKutusuEl) return;
         const aranan = aramaKutusuEl.value.trim().toLocaleLowerCase("tr-TR");
@@ -51,7 +52,8 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         const eslesenler = tumFilmler.filter((film) =>
-            film.baslik.toLocaleLowerCase("tr-TR").includes(aranan)
+            [film.baslik, film.bilgi, film.aciklama]
+                .some((alan) => (alan || "").toLocaleLowerCase("tr-TR").includes(aranan))
         );
         kartlariRenderEt(eslesenler);
     }
@@ -77,6 +79,13 @@ document.addEventListener("DOMContentLoaded", () => {
     // Arama kutusuna yazdıkça anlık filtrele
     if (aramaKutusuEl) {
         aramaKutusuEl.addEventListener("input", filmleriFiltrele);
+    }
+
+    if (filmAramaFormEl) {
+        filmAramaFormEl.addEventListener("submit", (e) => {
+            e.preventDefault();
+            filmleriFiltrele();
+        });
     }
 
     // Temizle düğmesi

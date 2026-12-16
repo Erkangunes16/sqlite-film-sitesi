@@ -1,6 +1,7 @@
 import os
 import sqlite3
 from flask import Flask, render_template, request, jsonify
+from seed import init_db
 
 app = Flask(__name__)
 
@@ -22,6 +23,9 @@ def ensure_db():
         conn.executescript(f.read())
     conn.commit()
     conn.close()
+
+
+init_db()
 
 
 # --- HTML SAYFA ROTALARI ---
