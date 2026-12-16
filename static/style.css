@@ -9,6 +9,9 @@
     --accent: #b45309;
     --accent-hover: #92400e;
     --accent-text: #ffffff;
+    --button-accent: #0f766e;
+    --button-accent-hover: #115e59;
+    --button-accent-text: #ffffff;
     --border-color: #cbd5e1;
     --success-bg: #ecfdf5;
     --success-border: #10b981;
@@ -108,8 +111,8 @@ textarea:focus-visible {
 }
 
 .nav-link.active {
-    background-color: var(--accent);
-    color: var(--accent-text);
+    background-color: var(--button-accent);
+    color: var(--button-accent-text);
     font-weight: 700;
 }
 
@@ -207,12 +210,12 @@ textarea:focus-visible {
 }
 
 .btn-primary {
-    background-color: var(--accent);
-    color: var(--accent-text);
+    background-color: var(--button-accent);
+    color: var(--button-accent-text);
 }
 
 .btn-primary:hover {
-    background-color: var(--accent-hover);
+    background-color: var(--button-accent-hover);
 }
 
 .btn-secondary {
